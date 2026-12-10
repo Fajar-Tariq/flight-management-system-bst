@@ -1,0 +1,3 @@
+50,lhr,kar,pia,12:30,15:00,02:30,20000,Scheduled
+70,lhr,kar,pia,12:30,16:10,03:40,40000,Scheduled
+55,lhr,kar,pia,13:00,15:50,02:50,35000,Scheduled
