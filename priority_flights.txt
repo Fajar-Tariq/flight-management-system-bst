@@ -1,1 +1,12 @@
-202,islamabad,karachi,09:00,10:30,01:30,03:30,18000,Scheduled,0
+217,lahore,sialkot,pia,07:00,08:00,01:00,7000,Scheduled,0
+202,karachi,islamabad,airblue,08:00,10:00,02:00,22000,Scheduled,0
+205,multan,karachi,pia,07:45,09:30,01:45,16000,Scheduled,0
+218,sialkot,karachi,sereneair,09:00,11:00,02:00,7000,Scheduled,0
+216,peshawar,islamabad,airblue,11:00,11:45,00:45,11000,Scheduled,0
+206,karachi,lahore,airsial,09:00,10:45,01:45,19000,Scheduled,0
+203,islamabad,lahore,sereneair,10:35,11:35,01:00,12000,Scheduled,0
+212,lahore,faisalabad,pia,10:30,11:45,01:15,12000,Scheduled,0
+208,multan,islamabad,sereneair,12:00,13:30,01:30,8000,Scheduled,0
+210,karachi,multan,airsial,12:00,13:30,01:30,7000,Scheduled,0
+214,quetta,islamabad,pia,12:00,13:30,01:30,10000,Scheduled,0
+201,lahore,karachi,pia,09:30,11:15,01:45,18000,Scheduled,0
